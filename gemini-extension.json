@@ -1,0 +1,12 @@
+{
+  "name": "getcha",
+  "version": "1.0.0",
+  "description": "Get new-car lease, rent, cash and installment quotes in Korea from Getcha (getcha.kr), and request a consultation.",
+  "mcpServers": {
+    "getcha": {
+      "type": "http",
+      "url": "https://mcp.getcha.kr/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
