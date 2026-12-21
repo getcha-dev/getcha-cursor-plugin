@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "getcha": {
+      "type": "http",
+      "url": "https://mcp.getcha.kr/mcp"
+    }
+  }
+}
